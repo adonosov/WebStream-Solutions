@@ -1,0 +1,152 @@
+/* Estilos generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080d17;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Cabecera */
+
+header {
+    background-color: #141d2d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #0066ff;
+}
+
+/* Menú de navegación */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #0066ff;
+}
+
+/* Sección principal */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #c0c0c0;
+    margin-bottom: 30px;
+}
+
+/* Botones */
+
+button {
+    background-color: #0066ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #004ac2;
+}
+
+/* Sección de servicios */
+
+.servicios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
+
+/* Tarjetas */
+
+.tarjeta {
+    background-color: #141d2d;
+    border: 1px solid #293548;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.tarjeta h3 {
+    color: #0066ff;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    color: #c0c0c0;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: #0066ff;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #141d2d;
+    color: #c0c0c0;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .servicios {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 90%;
+    }
+}
